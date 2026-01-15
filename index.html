@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Bookmark Manager</title>
+  </head>
+
+  <body class="bg-[#eef5f3]">
+    <div class="flex min-h-screen">
+      <aside class="w-64 bg-white p-6 border-r">
+        <div class="flex items-center gap-3 mb-8">
+          <img class="w-8 h-8" src="0e287b1b-0811-4c53-af75-a4cce94709c9.jpg" />
+          <h1 class="font-bold text-lg">Bookmark Manager</h1>
+        </div>
+
+        <div class="space-y-2 mb-6">
+          <p class="font-medium bg-gray-100 px-3 py-2 rounded">Home</p>
+          <p class="text-gray-600 px-3 py-2">Archived</p>
+        </div>
+
+        <p class="text-xs text-gray-400 mb-3">TAGS</p>
+
+        <div class="space-y-2 text-sm">
+          <p>AI</p>
+          <p>Community</p>
+          <p>Compatibility</p>
+          <p>CSS</p>
+          <p>Design</p>
+          <p>Framework</p>
+          <p>Git</p>
+          <p>HTML</p>
+          <p>JavaScript</p>
+          <p>Layout</p>
+          <p>Learning</p>
+          <p>Performance</p>
+          <p>Practice</p>
+          <p>Reference</p>
+          <p>Tools</p>
+          <p>Tutorial</p>
+        </div>
+      </aside>
+
+      <main class="flex-1 p-8">
+        <div class="flex justify-between items-center mb-8">
+          <input
+            class="w-96 border rounded-lg px-4 py-2"
+            type="text"
+            placeholder="Search by title..."
+          />
+          <div class="flex items-center gap-4">
+            <button class="bg-[#0f3d3e] text-white px-4 py-2 rounded-lg">
+              + Add Bookmark
+            </button>
+            <img class="w-10 h-10 rounded-full" src="avatar.jpg" />
+          </div>
+        </div>
+
+        <div class="flex justify-between items-center mb-6">
+          <h2 class="text-xl font-bold">All bookmarks</h2>
+          <button class="border px-4 py-2 rounded-lg text-sm">
+            ↑↓ Sort by
+          </button>
+        </div>
+
+        <div class="grid grid-cols-3 gap-6">
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <img class="w-8" src="frontent.jpg" />
+                <div>
+                  <h3 class="font-semibold">Frontend Mentor</h3>
+                  <p class="text-xs text-gray-500">frontendmentor.io</p>
+                </div>
+              </div>
+              <img src="3.jpg" class="w-4 h-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              Improve your front-end coding skills by building real projects.
+            </p>
+
+            <div class="flex gap-2 mb-4">
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >Practice</span
+              >
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >Learning</span
+              >
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >Community</span
+              >
+            </div>
+
+            <div class="flex justify-between text-xs text-gray-500">
+              <p>47</p>
+              <p>23 Sep</p>
+            </div>
+          </div>
+
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <img class="w-8" src="mdn.jpg" />
+                <div>
+                  <h3 class="font-semibold">MDN Web Docs</h3>
+                  <p class="text-xs text-gray-500">developer.mozilla.org</p>
+                </div>
+              </div>
+              <img src="3.jpg" class="w-4 h-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              The MDN Web Docs site provides information about Open Web
+              technologies.
+            </p>
+
+            <div class="flex gap-2 mb-4">
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">HTML</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">CSS</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >JavaScript</span
+              >
+            </div>
+
+            <div class="flex justify-between text-xs text-gray-500">
+              <p>152</p>
+              <p>24 Sep</p>
+            </div>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <img class="w-8" src="reac.jpg" />
+                <div>
+                  <h3 class="font-semibold">React Docs</h3>
+                  <p class="text-xs text-gray-500">react.dev</p>
+                </div>
+              </div>
+              <img src="3.jpg" class="w-4 h-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              The library for web and native user interfaces <br />Build used
+              interfaces out of individual pieces <br />
+              called components.
+            </p>
+
+            <div class="flex gap-2 mb-4">
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">HTML</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">CSS</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >JavaScript</span
+              >
+            </div>
+
+            <div class="flex justify-between text-xs text-gray-500">
+              <p>152</p>
+              <p>24 Sep</p>
+            </div>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <img class="w-8" src="clau.jpg" />
+                <div>
+                  <h3 class="font-semibold">Claude</h3>
+                  <p class="text-xs text-gray-500">developer.mozilla.org</p>
+                </div>
+              </div>
+              <img src="3.jpg" class="w-4 h-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              The MDN Web Docs site provides information about Open Web
+              technologies.
+            </p>
+
+            <div class="flex gap-2 mb-4">
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">HTML</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">CSS</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >JavaScript</span
+              >
+            </div>
+
+            <div class="flex justify-between text-xs text-gray-500">
+              <p>152</p>
+              <p>24 Sep</p>
+            </div>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <img class="w-8" src="web.jpg" />
+                <div>
+                  <h3 class="font-semibold">Web Dev Docs</h3>
+                  <p class="text-xs text-gray-500">developer.mozilla.org</p>
+                </div>
+              </div>
+              <img src="3.jpg" class="w-4 h-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              The MDN Web Docs site provides information about Open Web
+              technologies.
+            </p>
+
+            <div class="flex gap-2 mb-4">
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">HTML</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">CSS</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >JavaScript</span
+              >
+            </div>
+
+            <div class="flex justify-between text-xs text-gray-500">
+              <p>152</p>
+              <p>24 Sep</p>
+            </div>
+          </div>
+          <div class="bg-white p-5 rounded-xl shadow-sm">
+            <div class="flex justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <img class="w-8" src="tailwing.jpg" />
+                <div>
+                  <h3 class="font-semibold">Tailwind CSS Docs</h3>
+                  <p class="text-xs text-gray-500">tailwindcss.com</p>
+                </div>
+              </div>
+              <img src="3.jpg" class="w-4 h-4" />
+            </div>
+
+            <p class="text-sm text-gray-600 mb-4">
+              The MDN Web Docs site provides information about Open Web
+              technologies.
+            </p>
+
+            <div class="flex gap-2 mb-4">
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">HTML</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded">CSS</span>
+              <span class="bg-gray-100 text-xs px-2 py-1 rounded"
+                >JavaScript</span
+              >
+            </div>
+
+            <div class="flex justify-between text-xs text-gray-500">
+              <p>152</p>
+              <p>24 Sep</p>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
